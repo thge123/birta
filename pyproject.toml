@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "birta"
+version = "0.0.1"
+description = "First-principles spatial dispersion and multipolar optical response (in preparation)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Torsten Geirsson" }]
+keywords = ["spatial dispersion", "optical activity", "magnetoelectric", "Bethe-Salpeter", "DFT"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Repository = "https://github.com/thge123/birta"
